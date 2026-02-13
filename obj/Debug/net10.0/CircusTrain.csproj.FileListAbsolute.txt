@@ -1,0 +1,14 @@
+/home/ineoaas/Development/C# Practice/CircusTrain/obj/Debug/net10.0/CircusTrain.GeneratedMSBuildEditorConfig.editorconfig
+/home/ineoaas/Development/C# Practice/CircusTrain/obj/Debug/net10.0/CircusTrain.AssemblyInfoInputs.cache
+/home/ineoaas/Development/C# Practice/CircusTrain/obj/Debug/net10.0/CircusTrain.AssemblyInfo.cs
+/home/ineoaas/Development/C# Practice/CircusTrain/obj/Debug/net10.0/CircusTrain.csproj.CoreCompileInputs.cache
+/home/ineoaas/Development/C# Practice/CircusTrain/bin/Debug/net10.0/CircusTrain
+/home/ineoaas/Development/C# Practice/CircusTrain/bin/Debug/net10.0/CircusTrain.deps.json
+/home/ineoaas/Development/C# Practice/CircusTrain/bin/Debug/net10.0/CircusTrain.runtimeconfig.json
+/home/ineoaas/Development/C# Practice/CircusTrain/bin/Debug/net10.0/CircusTrain.dll
+/home/ineoaas/Development/C# Practice/CircusTrain/bin/Debug/net10.0/CircusTrain.pdb
+/home/ineoaas/Development/C# Practice/CircusTrain/obj/Debug/net10.0/CircusTrain.dll
+/home/ineoaas/Development/C# Practice/CircusTrain/obj/Debug/net10.0/refint/CircusTrain.dll
+/home/ineoaas/Development/C# Practice/CircusTrain/obj/Debug/net10.0/CircusTrain.pdb
+/home/ineoaas/Development/C# Practice/CircusTrain/obj/Debug/net10.0/CircusTrain.genruntimeconfig.cache
+/home/ineoaas/Development/C# Practice/CircusTrain/obj/Debug/net10.0/ref/CircusTrain.dll
