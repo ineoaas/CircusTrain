@@ -1,4 +1,3 @@
-using System.Runtime.InteropServices.Marshalling;
 using Animals;
 
 namespace WagonOptimizer
@@ -25,10 +24,23 @@ namespace WagonOptimizer
             for (int i = 0; i < Animals.Count; i++)
             {
                 Animal existingAnimal = Animals[i];
-                // See if ther new animal is a carnivore
+                // See if the new animal is a carnivore
                 if (newAnimal.Diet == "Carnivore")
                 {
                     if (existingAnimal.Diet == "Herbivore")
+                    {
+                        return false;
+                    }
+                    // Carnivores will eat any animal smaller than them
+                    if (existingAnimal.Points < newAnimal.Points)
+                    {
+                        return false;
+                    }
+                }
+                // If existing animal is a carnivore, it will eat the new animal if it's smaller
+                if (existingAnimal.Diet == "Carnivore")
+                {
+                    if (newAnimal.Points < existingAnimal.Points)
                     {
                         return false;
                     }

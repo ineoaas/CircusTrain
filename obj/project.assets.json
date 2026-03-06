@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/ineoaas/Development/C# Practice/CircusTrain/CircusTrain.csproj",
+      "projectUniqueName": "/home/ineoaas/Fontys/SDE - EN/C# Practice/CircusTrain/CircusTrain.csproj",
       "projectName": "CircusTrain",
-      "projectPath": "/home/ineoaas/Development/C# Practice/CircusTrain/CircusTrain.csproj",
+      "projectPath": "/home/ineoaas/Fontys/SDE - EN/C# Practice/CircusTrain/CircusTrain.csproj",
       "packagesPath": "/home/ineoaas/.nuget/packages/",
-      "outputPath": "/home/ineoaas/Development/C# Practice/CircusTrain/obj/",
+      "outputPath": "/home/ineoaas/Fontys/SDE - EN/C# Practice/CircusTrain/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/home/ineoaas/.nuget/NuGet/NuGet.Config"
@@ -65,7 +65,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "/usr/lib/sdk/dotnet10/lib/sdk/10.0.102/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "/home/ineoaas/.dotnet/sdk/10.0.103/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",
